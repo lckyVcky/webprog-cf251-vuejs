@@ -5,18 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>˚₊‧꒰ა personal profile ໒꒱‧₊˚</title>
   <link rel="stylesheet" href="css/style.css?version=0.1">
+  <link rel="stylesheet" href="css/mystyle.css?version=4">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Figtree:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,500&family=Space+Mono&display=swap" rel="stylesheet">
 </head>
 <body id="top">
-
-  <h1>Vue Example</h1>
-  <p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
-
-  <div id="app">
-    {{ message }}
-  </div>
 
   <h1>Vue Example</h1>
   <p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
@@ -32,191 +26,160 @@
     </div>
   </div>
 
-  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-  <script src="js/vue.js"></script>
-
-<div class="hero">
-  <header class="hero-nav">
-    <ul>
-      <li><a class="pill" href="#about">About me</a></li>
-      <li><a class="pill" href="#school">School</a></li>
-      <li><a class="pill" href="#friends">Friends</a></li>
-      <li><a class="pill" href="#hobbies">Hobbies</a></li>
-      <li><a class="pill" href="#music">Music</a></li>
-      <li><a class="pill" href="#media">Watchlist</a></li>
-    </ul>
-    <a class="pill" href="#contact">Contact</a>
-  </header>
-  <h1 class="name"><span>Veolia</span><span>Iram</span></h1>
-  <p class="tagline">Computer Science student, gamer &amp; baker</p>
-  <a class="scroll-hint" href="#explore">Scroll down ↓</a>
-</div>
-
-<main>
-<section class="explore" id="explore">
-  <div class="topbar">
-    <div class="who">Veolia Iram<small>Computer Science Student<br>Cybersecurity &amp; Forensics</small></div>
-    <div class="right">
-      <button class="pill" id="themeBtn" type="button">Dark mode</button>
-      <a class="pill" href="#about">About me ↗</a>
-    </div>
-  </div>
-  <p class="eyebrow">A PERSONAL COLLECTION — 2026</p>
-  <h2 class="big">Explore my <em>world.</em></h2>
-  <p class="sub">use the buttons or swipe through the pics &lt;3</p>
-  <div class="stage" id="stage" aria-roledescription="carousel">
-    <button class="slide" type="button" aria-label="Photo 1" style="--img:url(../ME1.jpeg)"></button>
-    <button class="slide" type="button" aria-label="Photo 2" style="--img:url(../ME2.jpeg)"></button>
-    <button class="slide" type="button" aria-label="Photo 3" style="--img:url(../ME3.jpeg)"></button>
-    <button class="slide" type="button" aria-label="Photo 4" style="--img:url(../ME4.jpeg)"></button>
-    <button class="slide" type="button" aria-label="Photo 5" style="--img:url(../WONYO1.jpeg)"></button>
-    <button class="slide" type="button" aria-label="Photo 6" style="--img:url(../wonwoo1.jpeg)"></button>
-    <button class="slide" type="button" aria-label="Photo 7" style="--img:url(../MECORE3.jpeg)"></button>
-  </div>
-  <div class="controls">
-    <div class="row">
-      <button id="prev" type="button" aria-label="Previous"><-</button>
-      <span id="count">01 / 07</span>
-      <button id="next" type="button" aria-label="Next">-></button>
-    </div>
-    <div class="dots" id="dots"></div>
-    <span>DRAG, SCROLL OR USE THE ARROWS TO EXPLORE</span>
-  </div>
-</section>
-
-<section class="block" id="about">
-  <h2>About me</h2>
-  <p class="bio">Hi, I'm Veolia, but you can call me Olah. I'm a Computer Science student at Asia Pacific College in Makati, specializing in Cybersecurity and Forensics. When I'm not studying, I'm gaming, watching anime, reading, or baking and cooking something.</p>
-  <div class="profile">
-    <img class="pfp" src="PIC.jpeg" alt="Veolia Iram">
-    <dl>
-      <dt>Name</dt><dd>Veolia Iram</dd>
-      <dt>Nickname</dt><dd>Olah</dd>
-      <dt>School</dt><dd>Asia Pacific College</dd>
-      <dt>Course</dt><dd>BS Computer Science</dd>
-      <dt>Focus</dt><dd>Cybersecurity &amp; Forensics</dd>
-    </dl>
-  </div>
-  <h3 class="sub-h">Quick facts</h3>
-  <div class="facts">
-    <div class="fact"><b>Favorite games</b>Mobile Legends, Wuthering Waves, NTE, Arknights: Endfield</div>
-    <div class="fact"><b>Stress Reliever</b>Baking and cooking</div>
-    <div class="fact"><b>Watching &amp; reading</b>Anime and manga</div>
-    <div class="fact"><b>Currently learning</b>Web programming (HTML, CSS, JavaScript)</div>
-  </div>
-  <h3 class="sub-h">Skills &amp; tools</h3>
-  <ul class="tags"><li>HTML</li><li>CSS</li><li>Flexbox</li><li>Grid</li><li>JavaScript</li><li>Git &amp; GitHub</li></ul>
-</section>
-
-<section class="block" id="school">
-  <h2>School &amp; course</h2>
-  <div class="grid2">
-    <article class="tile"><h3>My school</h3><p>Asia Pacific College (APC), Makati</p></article>
-    <article class="tile"><h3>My course</h3><p>Bachelor of Science in Computer Science, specialization in Cybersecurity and Forensics</p></article>
-  </div>
-  <ol class="timeline">
-    <li><time>2026 – now</time><div><b>Asia Pacific College</b>BS Computer Science, Cybersecurity and Forensics</div></li>
-  </ol>
-</section>
-
-<section class="block" id="friends">
-  <h2>Friends</h2>
-  <p class="lead">biepeps</p>
-  <div class="photos">
-    <img src="KASIN2.jpeg" alt="Friends" loading="lazy">
-    <img src="BIEPEP2.jpeg" alt="Friends" loading="lazy">
-    <img src="LITH.jpeg" alt="Friends" loading="lazy">
-    <img src="FRIEND%202.jpeg" alt="Friends" loading="lazy">
-    <img src="KASIN1.jpeg" alt="Friends" loading="lazy">
-    <img src="BIEPEP1.jpeg" alt="Friends" loading="lazy">
-    <img src="BIEPEP3.jpeg" alt="Friends" loading="lazy">
-    <img src="YUMI.jpeg" alt="Friends" loading="lazy">
-  </div>
-</section>
-
-<section class="block" id="hobbies">
-  <h2>Hobbies</h2>
-  <ul class="tags"><li>Games</li><li>Reading</li><li>Watch anime</li><li>Baking</li><li>Cooking</li></ul>
-  <p class="lead">Games I play: Mobile Legends, NTE, Wuthering Waves, Arknights: Endfield</p>
-  <div class="photos">
-    <img src="EMEL1.jpeg" alt="Mobile Legends" loading="lazy">
-    <img src="EMEL2.jpeg" alt="Mobile Legends" loading="lazy">
-    <img src="EMEL3.jpeg" alt="Mobile Legends" loading="lazy">
-    <img src="NTE1.jpeg" alt="Neverness to Everness" loading="lazy">
-    <img src="WUWA1.jpeg" alt="Wuthering Waves" loading="lazy">
-    <img src="ARBI1.jpeg" alt="Roblox" loading="lazy">
-    <img src="HABI1.jpeg" alt="Gacha" loading="lazy">
-    <img src="HABI2.jpeg" alt="Gachiakuta" loading="lazy">
-    <img src="ANIME1.jpeg" alt="Manga" loading="lazy">
-  </div>
-</section>
-
-
-<section class="block" id="music">
-  <h2>⋆˚｡⋆୨୧˚ 𝓂𝓎 𝓂𝓊𝓈𝒾𝒸 ˚୨୧⋆｡˚⋆</h2>
-  <p class="lead">tap an artist to see my fave songs from them ♡</p>
-  <div class="artists" id="artists"></div>
-</section>
-
-
-<section class="block" id="media">
-  <h2>my watchlist &amp; shelf</h2>
-
-  <div id="mediaApp" v-cloak>
-    
-    <div class="mtabs">
-      <button v-for="t in types" :key="t" type="button" :class="{ on: type === t }" @click="type = t">{{ label(t) }}</button>
-    </div>
-
-    <div class="mtabs">
-      <button v-for="s in statuses" :key="s" type="button" :class="{ on: status === s }" @click="status = s">{{ s }}</button>
-    </div>
-
-    <input class="msearch" v-model="query" type="search" placeholder="search a title…" aria-label="Search titles">
-    <p id="mediaCount">{{ shown.length }} of {{ items.length }}</p>
-
-    <div class="gallery">
-      <figure class="stamp" v-for="i in shown" :key="i.type + i.title">
-        <img :src="i.img" :alt="i.title" loading="lazy">
-        <figcaption>{{ i.title }}</figcaption>
-        <span class="star" v-if="i.fav">★</span>
-      </figure>
-    </div>
-    <p class="lead" v-if="shown.length === 0">nothing here yet ♡</p>
-  </div>
-</section>
-</main>
-
-
-<footer class="site-foot" id="contact">
-  <div class="connect">
-    <div>
-      <h2>Let’s connect</h2>
-      <p>Curious how I made this page? Come peek at my code on GitHub.</p>
-    </div>
-    <div class="buttons">
-      <a class="pill" href="https://github.com/lckyVcky">Visit my GitHub</a>
-      <a class="pill" href="https://github.com/lckyVcky?tab=repositories">View my repositories</a>
-    </div>
+  <div class="hero">
+    <header class="hero-nav">
+      <ul>
+        <li><a class="pill" href="#about">About me</a></li>
+        <li><a class="pill" href="#school">School</a></li>
+        <li><a class="pill" href="#friends">Friends</a></li>
+        <li><a class="pill" href="#hobbies">Hobbies</a></li>
+        <li><a class="pill" href="#music">Music</a></li>
+        <li><a class="pill" href="#media">Watchlist</a></li>
+      </ul>
+      <a class="pill" href="#contact">Contact</a>
+    </header>
+    <h1 class="name"><span>Veolia</span><span>Iram</span></h1>
+    <p class="tagline">Computer Science student, gamer &amp; baker</p>
+    <a class="scroll-hint" href="#explore">Scroll down ↓</a>
   </div>
 
-  <div class="foot-dark">
-    <p class="big-name">Veolia Iram</p>
-    <div class="foot-row">
-      <span>© 2026 Veolia Iram</span>
-      <a href="#" onclick="const d=document.getElementById('resources'); d.querySelector('iframe').src='resources.html'+(document.documentElement.dataset.theme==='dark'?'?dark':''); d.showModal(); return false;">Resources and Credits</a>
-      <a href="#top">Back to top ↑</a>
-    </div>
-  </div>
-</footer>
+  <main>
+    <section class="explore" id="explore">
+      <div class="topbar">
+        <div class="who">Veolia Iram<small>Computer Science Student<br>Cybersecurity &amp; Forensics</small></div>
+        <div class="right">
+          <button class="pill" id="themeBtn" type="button">Dark mode</button>
+          <a class="pill" href="#about">About me ↗</a>
+        </div>
+      </div>
+      <p class="eyebrow">A PERSONAL COLLECTION — 2026</p>
+      <h2 class="big">Explore my <em>world.</em></h2>
+      <p class="sub">use the buttons or swipe through the pics &lt;3</p>
+      <div class="stage" id="stage" aria-roledescription="carousel">
+        <button class="slide" type="button" aria-label="Photo 1" style="--img:url(../ME1.jpeg)"></button>
+        <button class="slide" type="button" aria-label="Photo 2" style="--img:url(../ME2.jpeg)"></button>
+        <button class="slide" type="button" aria-label="Photo 3" style="--img:url(../ME3.jpeg)"></button>
+        <button class="slide" type="button" aria-label="Photo 4" style="--img:url(../ME4.jpeg)"></button>
+        <button class="slide" type="button" aria-label="Photo 5" style="--img:url(../WONYO1.jpeg)"></button>
+        <button class="slide" type="button" aria-label="Photo 6" style="--img:url(../wonwoo1.jpeg)"></button>
+        <button class="slide" type="button" aria-label="Photo 7" style="--img:url(../MECORE3.jpeg)"></button>
+      </div>
+      <div class="controls">
+        <div class="row">
+          <button id="prev" type="button" aria-label="Previous">&lt;-</button>
+          <span id="count">01 / 07</span>
+          <button id="next" type="button" aria-label="Next">-&gt;</button>
+        </div>
+        <div class="dots" id="dots"></div>
+        <span>DRAG, SCROLL OR USE THE ARROWS TO EXPLORE</span>
+      </div>
+    </section>
 
-<dialog id="resources" style="width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0">
-  <iframe title="Resources and Credits" style="width:100%;height:100%;border:0;display:block"></iframe>
-</dialog>
-<script>addEventListener("message", e => { if (e.data === "closeResources") document.getElementById("resources").close(); });</script>
+    <section class="block" id="about">
+      <h2>About me</h2>
+      <p class="bio">Hi, I'm Veolia, but you can call me Olah. I'm a Computer Science student at Asia Pacific College in Makati, specializing in Cybersecurity and Forensics. When I'm not studying, I'm gaming, watching anime, reading, or baking and cooking something.</p>
+      <div class="profile">
+        <img class="pfp" src="PIC.jpeg" alt="Veolia Iram">
+        <dl>
+          <dt>Name</dt><dd>Veolia Iram</dd>
+          <dt>Nickname</dt><dd>Olah</dd>
+          <dt>School</dt><dd>Asia Pacific College</dd>
+          <dt>Course</dt><dd>BS Computer Science</dd>
+          <dt>Focus</dt><dd>Cybersecurity &amp; Forensics</dd>
+        </dl>
+      </div>
+      <h3 class="sub-h">Quick facts</h3>
+      <div class="facts">
+        <div class="fact"><b>Favorite games</b>Mobile Legends, Wuthering Waves, NTE, Arknights: Endfield</div>
+        <div class="fact"><b>Stress Reliever</b>Baking and cooking</div>
+        <div class="fact"><b>Watching &amp; reading</b>Anime and manga</div>
+        <div class="fact"><b>Currently learning</b>Web programming (HTML, CSS, JavaScript)</div>
+      </div>
+      <h3 class="sub-h">Skills &amp; tools</h3>
+      <ul class="tags"><li>HTML</li><li>CSS</li><li>Flexbox</li><li>Grid</li><li>JavaScript</li><li>Git &amp; GitHub</li></ul>
+    </section>
 
-<script src="https://cdn.jsdelivr.net/npm/vue@3.5.13/dist/vue.global.prod.js"></script>
-<script src="java/myjava.js"></script>
+    <section class="block" id="school">
+      <h2>School &amp; course</h2>
+      <div class="grid2">
+        <article class="tile"><h3>My school</h3><p>Asia Pacific College (APC), Makati</p></article>
+        <article class="tile"><h3>My course</h3><p>Bachelor of Science in Computer Science, specialization in Cybersecurity and Forensics</p></article>
+      </div>
+      <ol class="timeline">
+        <li><time>2026 – now</time><div><b>Asia Pacific College</b>BS Computer Science, Cybersecurity and Forensics</div></li>
+      </ol>
+    </section>
 
-</body>
-</html>
+    <section class="block" id="friends">
+      <h2>Friends</h2>
+      <p class="lead">biepeps</p>
+      <div class="photos">
+        <img src="KASIN2.jpeg" alt="Friends" loading="lazy">
+        <img src="BIEPEP2.jpeg" alt="Friends" loading="lazy">
+        <img src="LITH.jpeg" alt="Friends" loading="lazy">
+        <img src="FRIEND%202.jpeg" alt="Friends" loading="lazy">
+        <img src="KASIN1.jpeg" alt="Friends" loading="lazy">
+        <img src="BIEPEP1.jpeg" alt="Friends" loading="lazy">
+        <img src="BIEPEP3.jpeg" alt="Friends" loading="lazy">
+        <img src="YUMI.jpeg" alt="Friends" loading="lazy">
+      </div>
+    </section>
+
+    <section class="block" id="hobbies">
+      <h2>Hobbies</h2>
+      <ul class="tags"><li>Games</li><li>Reading</li><li>Watch anime</li><li>Baking</li><li>Cooking</li></ul>
+      <p class="lead">Games I play: Mobile Legends, NTE, Wuthering Waves, Arknights: Endfield</p>
+      <div class="photos">
+        <img src="EMEL1.jpeg" alt="Mobile Legends" loading="lazy">
+        <img src="EMEL2.jpeg" alt="Mobile Legends" loading="lazy">
+        <img src="EMEL3.jpeg" alt="Mobile Legends" loading="lazy">
+        <img src="NTE1.jpeg" alt="Neverness to Everness" loading="lazy">
+        <img src="WUWA1.jpeg" alt="Wuthering Waves" loading="lazy">
+        <img src="ARBI1.jpeg" alt="Roblox" loading="lazy">
+        <img src="HABI1.jpeg" alt="Gacha" loading="lazy">
+        <img src="HABI2.jpeg" alt="Gachiakuta" loading="lazy">
+        <img src="ANIME1.jpeg" alt="Manga" loading="lazy">
+      </div>
+    </section>
+
+    <section class="block" id="music">
+      <h2>⋆˚｡⋆୨୧˚ 𝓂𝓎 𝓂𝓊𝓈𝒾𝒸 ˚୨୧⋆｡˚⋆</h2>
+      <p class="lead">tap an artist to see my fave songs from them ♡</p>
+      <div class="artists" id="artists"></div>
+    </section>
+
+    <section class="block" id="media">
+      <h2>my watchlist &amp; shelf</h2>
+
+      <div id="mediaApp" v-cloak>
+        <div class="mtabs">
+          <button v-for="t in types" :key="t" type="button" :class="{ on: type === t }" @click="type = t">{{ label(t) }}</button>
+        </div>
+
+        <div class="mtabs">
+          <button v-for="s in statuses" :key="s" type="button" :class="{ on: status === s }" @click="status = s">{{ s }}</button>
+        </div>
+
+        <input class="msearch" v-model="query" type="search" placeholder="search a title…" aria-label="Search titles">
+        <p id="mediaCount">{{ shown.length }} of {{ items.length }}</p>
+
+        <div class="gallery">
+          <figure class="stamp" v-for="i in shown" :key="i.type + i.title">
+            <img :src="i.img" :alt="i.title" loading="lazy">
+            <figcaption>{{ i.title }}</figcaption>
+            <span class="star" v-if="i.fav">★</span>
+          </figure>
+        </div>
+        <p class="lead" v-if="shown.length === 0">nothing here yet ♡</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot" id="contact">
+    <div class="connect">
+      <div>
+        <h2>Let’s connect</h2>
+        <p>Curious how I made this page? Come peek at my code on GitHub.</p>
+      </div>
+      <div class="buttons">
+        <a class="pill
