@@ -2,76 +2,35 @@
 <html>
 <head>
   <title>My first Vue page</title>
-  <link rel="stylesheet" href="css/style.css?version=0.1">
-  <link rel="stylesheet" href="css/css-grid.css?version=0.2">
-<link rel="stylesheet" href="css/flexbox.css?version=0.1">
+  <style>
+    #app {
+      display: inline-block;
+      padding: 10px;
+      font-size: x-large;
+      background-color: plum;
+    }
+  </style>
 </head>
 <body>
 
-<h1>Vue Example</h1>
+  <h1>Vue Example</h1>
+  <p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
 
-<p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
-
-<div id="app">
-  {{ message }}
-</div>
-
-<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-<script src="js/vue.js"></script>
-
-<h1>Personal Profile Web page of Veolia Iram </h1>
-
-<div class="container">
-  <div>1
-
-    About Me<br>
- ( Do not include birthdate / age / contact information)<br>
-
+  <div id="app">
+    {{ message }}
   </div>
-  <div>2
-Education / Achievements<br>
 
-<div class="container2">
-  <div>1    Course  BS Computer Science with Specialization of Cybersecurity and Forensics </div>
-</div>
-
-
-
-
-
-  </div>
-  <div>3
-
-    IT Experience<br>
- None Yet <br>
-
-  </div>  
-  <div>4
-Hobbies & Interests<br>
-Reading<br>
-Baking<br>
-
-  </div>
-  <div>5
-
-Goals In Life / Dream<br>
- To finish my studiesbr>
- To be good at coding<br>
-
-  </div>
-  <div>6  
-
-Picture Gallery<br>
- <img src="https://www.imdb.com/name/nm13177343/mediaviewer/rm3514138369/?ref_=nm_ph_4" width="500" height="600">
-
-  </div>  
-  <div>7</div>
-  <div>8</div>  
-</div>
-
-
-
-
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script>
+    const app = Vue.createApp({
+      data() {
+        return {
+          message: "Hello World!"
+        }
+      }
+    })
+    app.mount('#app')
+  </script>
 
 </body>
 </html>
