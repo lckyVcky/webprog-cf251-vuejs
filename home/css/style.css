@@ -257,3 +257,34 @@ body.has-player { padding-bottom: 6rem; }
 
 [v-cloak] { display: none; }
 .msearch { width: min(320px, 100%); padding: .5rem .9rem; margin-top: .4rem; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink); font: .85rem var(--body); }
+#app {
+  display: inline-block;
+  padding: 10px;
+  font-size: x-large;
+  background-color: plum;
+}
+
+#app > div {
+  border: solid black 1px;
+  width: 80%;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+figure {
+  width: 80px;
+  padding: 10px;
+  margin: 10px;
+  background-color: lightskyblue;
+  border-radius: 5px;
+}
+
+figcaption {
+  text-align: center;
+}
+
+img {
+  width: 100%;
+}
